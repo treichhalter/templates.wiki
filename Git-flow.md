@@ -1,1 +1,0 @@
-Prefere the git flow workflow using git. 
